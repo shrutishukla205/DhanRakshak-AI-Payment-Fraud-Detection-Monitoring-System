@@ -1,2 +1,2 @@
 DhanRakshak AI – Payment Fraud Detection & Monitoring System
-An end-to-end machine learning system for detecting fraudulent payment transactions, monitoring transaction risks, and evaluating model performance while accounting for delayed fraud labels and incomplete feedback.
+An intelligent, AI-driven fraud detection platform engineered to identify suspicious payment patterns, mitigate financial threats, and strengthen digital payment security through predictive machine learning and proactive risk monitoring.
